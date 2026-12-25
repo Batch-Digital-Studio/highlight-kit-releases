@@ -1,0 +1,5 @@
+{
+ "version": "1.1.0",
+ "sha256": "e92b807144a0f57eb98f4a34a4c98b27fa2a1b605c5f252873fcd3526325eaf7",
+ "notes": "- Updates itself: new versions download in the background, then press \"Restart to update\"\n- The version number is in the top bar"
+}

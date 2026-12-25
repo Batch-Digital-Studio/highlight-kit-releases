@@ -2,7 +2,7 @@
 
 Finds the best moments of your streams and turns them into vertical clips with captions. Also plans your posts and makes photo slideshows.
 
-### [⬇ Download for Windows 10 / 11](https://github.com/Batch-Digital-Studio/highlight-kit-releases/releases/latest/download/Highlight-Kit-Setup.exe)
+### [⬇ Download for Windows 10 / 11](https://github.com/Batch-Digital-Studio/highlight-kit-releases/raw/main/Highlight-Kit-Setup.exe)
 
 Everything runs on your own PC. It has no account or sign-in and never posts anything for you.
 
